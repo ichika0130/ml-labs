@@ -1,0 +1,5 @@
+model,conv1_filters_all_zero,share_zero_after_relu1,conv1_ms,conv2_ms,maxpool1_real_ms,maxpool1_shuffled_ms,maxpool1_all_zero_ms,whole_model_ms
+baseline,0,0.5139,1.91,3.668,5.874,9.063,2.149,20.69
+global_s95,0,0.4719,1.941,3.655,5.981,9.294,2.153,21.316
+layerwise_s90,11,0.5969,1.956,3.619,3.753,8.493,2.183,18.798
+layerwise_s95,21,0.6196,1.937,3.644,3.101,8.287,2.226,17.399

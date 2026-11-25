@@ -1,0 +1,16 @@
+method,target,weight_sparsity,params,nonzero_params,acc_before_finetune,acc_after_finetune,job
+none (baseline),0.0,0.0,1035132,1035132,0.9231,0.9231,baseline
+fine-tune only (control),0.0,0.0,1035132,1035132,0.9231,0.9284,unstructured_s00
+global unstructured,0.25,0.25,1035132,776445,0.9232,0.9297,global_s25
+global unstructured,0.5,0.5,1035132,517758,0.9243,0.9308,global_s50
+global unstructured,0.75,0.75,1035132,259071,0.9185,0.9309,global_s75
+global unstructured,0.9,0.9,1035132,103859,0.875,0.9281,global_s90
+global unstructured,0.95,0.95,1035132,52121,0.7648,0.9233,global_s95
+layer-wise unstructured,0.25,0.25,1035132,776445,0.921,0.9288,layerwise_s25
+layer-wise unstructured,0.5,0.5,1035132,517758,0.8308,0.9287,layerwise_s50
+layer-wise unstructured,0.75,0.75,1035132,259071,0.6062,0.92,layerwise_s75
+layer-wise unstructured,0.9,0.9,1035132,103859,0.1612,0.8755,layerwise_s90
+layer-wise unstructured,0.95,0.95,1035132,52121,0.0594,0.8312,layerwise_s95
+structured (filters),0.1,0.1088,922541,922541,0.9199,0.9291,structured_r10
+structured (filters),0.25,0.2663,759484,759484,0.8876,0.9295,structured_r25
+structured (filters),0.5,0.5215,495356,495356,0.7996,0.9219,structured_r50

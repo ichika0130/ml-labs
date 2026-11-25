@@ -1,0 +1,57 @@
+{
+  "id": "unstructured_s00",
+  "kind": "unstructured",
+  "scope": "global",
+  "sparsity": 0.0,
+  "epochs": 3,
+  "lr": 0.0003,
+  "seed": 42,
+  "before_finetune_val_acc": 0.9278,
+  "before_finetune_test_acc": 0.9231,
+  "arch_dims": {
+    "c1": 32,
+    "c2": 64,
+    "c3": 128,
+    "hidden": 150
+  },
+  "params": 1035132,
+  "nonzero_params": 1035132,
+  "weight_sparsity": 0.0,
+  "layer_sparsity": {
+    "conv1": 0.0,
+    "conv2": 0.0,
+    "conv3": 0.0,
+    "fc1": 0.0,
+    "fc2": 0.0
+  },
+  "test_acc": 0.9284,
+  "test_loss": 0.32384461059570313,
+  "final_val_acc": 0.9288,
+  "train_time_s": 71.1,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.04239234828678044,
+      "train_acc": 0.9851454545454545,
+      "val_loss": 0.25422470703125,
+      "val_acc": 0.9292,
+      "epoch_s": 23.95
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.029788674327189273,
+      "train_acc": 0.9902727272727273,
+      "val_loss": 0.2669274139404297,
+      "val_acc": 0.9298,
+      "epoch_s": 23.92
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.022016478034853935,
+      "train_acc": 0.9933090909090909,
+      "val_loss": 0.2822796142578125,
+      "val_acc": 0.9288,
+      "epoch_s": 23.27
+    }
+  ]
+}

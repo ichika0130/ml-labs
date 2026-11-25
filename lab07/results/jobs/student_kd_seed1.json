@@ -1,0 +1,111 @@
+{
+  "id": "student_kd_seed1",
+  "kind": "train",
+  "arch": "student",
+  "loss": "kd",
+  "epochs": 10,
+  "lr": 0.001,
+  "seed": 1,
+  "arch_dims": {
+    "c1": 16,
+    "c2": 32,
+    "c3": 32,
+    "hidden": 56
+  },
+  "params": 102482,
+  "nonzero_params": 102482,
+  "weight_sparsity": 0.0,
+  "layer_sparsity": {
+    "conv1": 0.0,
+    "conv2": 0.0,
+    "conv3": 0.0,
+    "fc1": 0.0,
+    "fc2": 0.0
+  },
+  "test_acc": 0.9082,
+  "test_loss": 0.294793098449707,
+  "final_val_acc": 0.915,
+  "train_time_s": 62.5,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.970189292907715,
+      "train_acc": 0.7566363636363637,
+      "val_loss": 0.6119553833007813,
+      "val_acc": 0.8332,
+      "epoch_s": 6.1
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.2673719894929365,
+      "train_acc": 0.8610181818181818,
+      "val_loss": 0.49683812866210936,
+      "val_acc": 0.866,
+      "epoch_s": 6.1
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.9148437709981745,
+      "train_acc": 0.8848909090909091,
+      "val_loss": 0.4032331787109375,
+      "val_acc": 0.8874,
+      "epoch_s": 6.01
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.7362900674213063,
+      "train_acc": 0.8975090909090909,
+      "val_loss": 0.3845698181152344,
+      "val_acc": 0.8872,
+      "epoch_s": 6.19
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.6223333371379158,
+      "train_acc": 0.9064363636363636,
+      "val_loss": 0.3304199462890625,
+      "val_acc": 0.9006,
+      "epoch_s": 6.2
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.5472157074581493,
+      "train_acc": 0.9129090909090909,
+      "val_loss": 0.3188048400878906,
+      "val_acc": 0.9034,
+      "epoch_s": 6.2
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.4839848694714633,
+      "train_acc": 0.9189818181818182,
+      "val_loss": 0.3054673553466797,
+      "val_acc": 0.9022,
+      "epoch_s": 6.36
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.43922222489010204,
+      "train_acc": 0.9247272727272727,
+      "val_loss": 0.29543428955078127,
+      "val_acc": 0.911,
+      "epoch_s": 6.29
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.40713066265366293,
+      "train_acc": 0.9263636363636364,
+      "val_loss": 0.2874898986816406,
+      "val_acc": 0.9072,
+      "epoch_s": 6.3
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.38034532330252907,
+      "train_acc": 0.9310727272727273,
+      "val_loss": 0.27774933471679686,
+      "val_acc": 0.915,
+      "epoch_s": 6.76
+    }
+  ]
+}
