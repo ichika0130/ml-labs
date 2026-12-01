@@ -1,0 +1,13 @@
+variant,base_model,lab07_checkpoint,quantization,backend,test_acc,agreement_with_fp32,size_bytes,gzip_bytes,weight_zero_share
+baseline,baseline,baseline,fp32,-,0.9231,1.0,4143672,3846441,0.0
+baseline+dynamic,baseline,baseline,dynamic,qnnpack,0.9235,0.9979,1318124,946917,0.0881
+baseline+static,baseline,baseline,static,qnnpack,0.9252,0.9958,1043092,679266,0.09
+pruned_global90,pruned_global90,global_s90,fp32,-,0.9281,1.0,4143672,695303,0.9
+pruned_global90+dynamic,pruned_global90,global_s90,dynamic,qnnpack,0.9283,0.997,1318124,264106,0.9
+pruned_global90+static,pruned_global90,global_s90,static,qnnpack,0.9296,0.9966,1043092,167045,0.9
+pruned_structured25,pruned_structured25,structured_r25,fp32,-,0.9295,1.0,3041144,2823555,0.0
+pruned_structured25+dynamic,pruned_structured25,structured_r25,dynamic,qnnpack,0.9295,0.9985,921132,655311,0.0867
+pruned_structured25+static,pruned_structured25,structured_r25,static,qnnpack,0.9301,0.9952,767316,505162,0.088
+distilled,distilled,student_kd_seed1,fp32,-,0.9082,1.0,413048,382886,0.0
+distilled+dynamic,distilled,student_kd_seed1,dynamic,qnnpack,0.9082,0.9976,149292,121819,0.0326
+distilled+static,distilled,student_kd_seed1,static,qnnpack,0.9077,0.9946,109716,81237,0.035

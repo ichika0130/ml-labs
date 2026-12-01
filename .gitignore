@@ -20,3 +20,9 @@ emissions.csv
 
 # Training checkpoints (Lab 6)
 checkpoints/
+
+# Project: keep the generated teacher data (it cannot be re-downloaded); the rest of
+# project/data is rebuilt by project/src/pipeline.py
+!project/data/
+project/data/*
+!project/data/raw/

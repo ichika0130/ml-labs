@@ -1,0 +1,27 @@
+{'tensor': 'conv2', 'shape': '64x32x3x3', 'bits': 8, 'granularity': 'per-tensor', 'scale': '5.308e-03', 'mse': '2.363e-06', 'sqnr_db': 34.89, 'max_abs_err': '2.654e-03', 'levels_used': 145, 'share_mapped_to_0': 0.0253}
+{'tensor': 'conv2', 'shape': '64x32x3x3', 'bits': 8, 'granularity': 'per-channel', 'scale': '5.862e-04..5.308e-03', 'mse': '4.779e-07', 'sqnr_db': 41.83, 'max_abs_err': '2.650e-03', 'levels_used': 254, 'share_mapped_to_0': 0.0105}
+{'tensor': 'conv2', 'shape': '64x32x3x3', 'bits': 4, 'granularity': 'per-tensor', 'scale': '9.630e-02', 'mse': '7.826e-04', 'sqnr_db': 9.69, 'max_abs_err': '4.815e-02', 'levels_used': 12, 'share_mapped_to_0': 0.4688}
+{'tensor': 'conv2', 'shape': '64x32x3x3', 'bits': 4, 'granularity': 'per-channel', 'scale': '1.064e-02..9.630e-02', 'mse': '1.558e-04', 'sqnr_db': 16.7, 'max_abs_err': '4.809e-02', 'levels_used': 15, 'share_mapped_to_0': 0.2072}
+{'tensor': 'conv2', 'shape': '64x32x3x3', 'bits': 2, 'granularity': 'per-tensor', 'scale': '6.741e-01', 'mse': '7.116e-03', 'sqnr_db': 0.1, 'max_abs_err': '3.366e-01', 'levels_used': 3, 'share_mapped_to_0': 0.9984}
+{'tensor': 'conv2', 'shape': '64x32x3x3', 'bits': 2, 'granularity': 'per-channel', 'scale': '7.445e-02..6.741e-01', 'mse': '4.918e-03', 'sqnr_db': 1.71, 'max_abs_err': '3.308e-01', 'levels_used': 3, 'share_mapped_to_0': 0.9004}
+{'tensor': 'fc1', 'shape': '150x6272', 'bits': 8, 'granularity': 'per-tensor', 'scale': '4.523e-03', 'mse': '1.704e-06', 'sqnr_db': 29.71, 'max_abs_err': '2.262e-03', 'levels_used': 159, 'share_mapped_to_0': 0.0972}
+{'tensor': 'fc1', 'shape': '150x6272', 'bits': 8, 'granularity': 'per-channel', 'scale': '1.403e-04..4.523e-03', 'mse': '2.540e-07', 'sqnr_db': 37.97, 'max_abs_err': '2.261e-03', 'levels_used': 255, 'share_mapped_to_0': 0.0158}
+{'tensor': 'fc1', 'shape': '150x6272', 'bits': 4, 'granularity': 'per-tensor', 'scale': '8.207e-02', 'mse': '3.538e-04', 'sqnr_db': 6.54, 'max_abs_err': '4.103e-02', 'levels_used': 12, 'share_mapped_to_0': 0.7886}
+{'tensor': 'fc1', 'shape': '150x6272', 'bits': 4, 'granularity': 'per-channel', 'scale': '2.545e-03..8.207e-02', 'mse': '8.218e-05', 'sqnr_db': 12.88, 'max_abs_err': '4.099e-02', 'levels_used': 15, 'share_mapped_to_0': 0.2638}
+{'tensor': 'fc1', 'shape': '150x6272', 'bits': 2, 'granularity': 'per-tensor', 'scale': '5.745e-01', 'mse': '1.590e-03', 'sqnr_db': 0.01, 'max_abs_err': '2.865e-01', 'levels_used': 3, 'share_mapped_to_0': 0.9999}
+{'tensor': 'fc1', 'shape': '150x6272', 'bits': 2, 'granularity': 'per-channel', 'scale': '1.781e-02..5.745e-01', 'mse': '1.425e-03', 'sqnr_db': 0.48, 'max_abs_err': '2.850e-01', 'levels_used': 3, 'share_mapped_to_0': 0.8702}
+int8 per-tensor conv2: 0 values differ from torch.quantize_per_tensor
+int8 per-tensor fc1: 0 values differ from torch.quantize_per_tensor
+{'weights_quantized': 'none (FP32)', 'bits': 32, 'granularity': '-', 'test_acc': 0.9231}
+{'weights_quantized': 'conv2 only', 'bits': 8, 'granularity': 'per-tensor', 'test_acc': 0.9231}
+{'weights_quantized': 'conv2 only', 'bits': 8, 'granularity': 'per-channel', 'test_acc': 0.9231}
+{'weights_quantized': 'conv2 only', 'bits': 4, 'granularity': 'per-tensor', 'test_acc': 0.921}
+{'weights_quantized': 'conv2 only', 'bits': 4, 'granularity': 'per-channel', 'test_acc': 0.9229}
+{'weights_quantized': 'conv2 only', 'bits': 2, 'granularity': 'per-tensor', 'test_acc': 0.2031}
+{'weights_quantized': 'conv2 only', 'bits': 2, 'granularity': 'per-channel', 'test_acc': 0.7906}
+{'weights_quantized': 'all layers', 'bits': 8, 'granularity': 'per-tensor', 'test_acc': 0.9232}
+{'weights_quantized': 'all layers', 'bits': 8, 'granularity': 'per-channel', 'test_acc': 0.9232}
+{'weights_quantized': 'all layers', 'bits': 4, 'granularity': 'per-tensor', 'test_acc': 0.9159}
+{'weights_quantized': 'all layers', 'bits': 4, 'granularity': 'per-channel', 'test_acc': 0.9193}
+{'weights_quantized': 'all layers', 'bits': 2, 'granularity': 'per-tensor', 'test_acc': 0.1}
+{'weights_quantized': 'all layers', 'bits': 2, 'granularity': 'per-channel', 'test_acc': 0.1964}

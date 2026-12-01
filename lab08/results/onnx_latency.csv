@@ -1,0 +1,49 @@
+setting,threads,batch,model,runtime,median_ms,min_rep_ms,max_rep_ms
+1t_b1,1,1,baseline,PyTorch FP32,0.8532,0.802,0.8767
+1t_b1,1,1,baseline,ONNX Runtime FP32,0.235,0.2295,0.2385
+1t_b1,1,1,baseline,ONNX Runtime int8 (dynamic),0.114,0.1116,0.1198
+1t_b1,1,1,pruned_global90,PyTorch FP32,0.852,0.8026,0.8895
+1t_b1,1,1,pruned_global90,ONNX Runtime FP32,0.2344,0.2291,0.2495
+1t_b1,1,1,pruned_global90,ONNX Runtime int8 (dynamic),0.1138,0.1124,0.1163
+1t_b1,1,1,pruned_structured25,PyTorch FP32,0.6092,0.5868,0.6236
+1t_b1,1,1,pruned_structured25,ONNX Runtime FP32,0.1521,0.1477,0.1529
+1t_b1,1,1,pruned_structured25,ONNX Runtime int8 (dynamic),0.0803,0.0784,0.0815
+1t_b1,1,1,distilled,PyTorch FP32,0.1606,0.1572,0.1662
+1t_b1,1,1,distilled,ONNX Runtime FP32,0.0541,0.0535,0.0547
+1t_b1,1,1,distilled,ONNX Runtime int8 (dynamic),0.0424,0.0421,0.0429
+4t_b1,4,1,baseline,PyTorch FP32,0.3459,0.3437,0.4154
+4t_b1,4,1,baseline,ONNX Runtime FP32,0.1079,0.1057,0.1159
+4t_b1,4,1,baseline,ONNX Runtime int8 (dynamic),0.1018,0.1016,0.1172
+4t_b1,4,1,pruned_global90,PyTorch FP32,0.3522,0.341,0.3879
+4t_b1,4,1,pruned_global90,ONNX Runtime FP32,0.1128,0.1049,0.1342
+4t_b1,4,1,pruned_global90,ONNX Runtime int8 (dynamic),0.1049,0.1013,0.1108
+4t_b1,4,1,pruned_structured25,PyTorch FP32,0.2721,0.2679,0.41
+4t_b1,4,1,pruned_structured25,ONNX Runtime FP32,0.0761,0.0745,0.0964
+4t_b1,4,1,pruned_structured25,ONNX Runtime int8 (dynamic),0.0815,0.0757,0.0855
+4t_b1,4,1,distilled,PyTorch FP32,0.1352,0.1286,0.1476
+4t_b1,4,1,distilled,ONNX Runtime FP32,0.038,0.0362,0.049
+4t_b1,4,1,distilled,ONNX Runtime int8 (dynamic),0.0541,0.0524,0.0559
+1t_b128,1,128,baseline,PyTorch FP32,21.5482,21.078,24.5402
+1t_b128,1,128,baseline,ONNX Runtime FP32,25.1884,24.81,27.0827
+1t_b128,1,128,baseline,ONNX Runtime int8 (dynamic),12.5757,12.2441,14.4772
+1t_b128,1,128,pruned_global90,PyTorch FP32,22.3634,21.567,23.3758
+1t_b128,1,128,pruned_global90,ONNX Runtime FP32,26.25,24.705,26.3866
+1t_b128,1,128,pruned_global90,ONNX Runtime int8 (dynamic),12.4446,12.3021,13.0108
+1t_b128,1,128,pruned_structured25,PyTorch FP32,16.1088,15.3049,17.256
+1t_b128,1,128,pruned_structured25,ONNX Runtime FP32,16.3518,16.2805,16.6344
+1t_b128,1,128,pruned_structured25,ONNX Runtime int8 (dynamic),8.532,8.2936,8.685
+1t_b128,1,128,distilled,PyTorch FP32,9.2212,8.8868,11.242
+1t_b128,1,128,distilled,ONNX Runtime FP32,6.4552,6.3251,6.5457
+1t_b128,1,128,distilled,ONNX Runtime int8 (dynamic),4.642,4.5378,4.9617
+4t_b128,4,128,baseline,PyTorch FP32,13.8004,12.7282,14.0217
+4t_b128,4,128,baseline,ONNX Runtime FP32,14.9661,13.8496,15.3178
+4t_b128,4,128,baseline,ONNX Runtime int8 (dynamic),10.8729,10.0758,10.9956
+4t_b128,4,128,pruned_global90,PyTorch FP32,14.0412,12.8478,14.8007
+4t_b128,4,128,pruned_global90,ONNX Runtime FP32,14.2666,14.0259,15.701
+4t_b128,4,128,pruned_global90,ONNX Runtime int8 (dynamic),9.9581,9.7942,10.7871
+4t_b128,4,128,pruned_structured25,PyTorch FP32,8.8857,8.6757,10.5348
+4t_b128,4,128,pruned_structured25,ONNX Runtime FP32,9.9124,9.4982,10.3649
+4t_b128,4,128,pruned_structured25,ONNX Runtime int8 (dynamic),7.1136,6.922,7.4891
+4t_b128,4,128,distilled,PyTorch FP32,4.7229,4.58,5.822
+4t_b128,4,128,distilled,ONNX Runtime FP32,3.9845,3.9298,4.1216
+4t_b128,4,128,distilled,ONNX Runtime int8 (dynamic),4.6925,4.5255,4.824

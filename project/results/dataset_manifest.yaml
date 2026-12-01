@@ -1,0 +1,54 @@
+raw_file: data/raw/teacher_requests.jsonl
+raw_sha256: 11b04e6df8f03eef4a584c3cbf85452466e7316edf61231a177764859e56ac94
+processed_sha256:
+  train.jsonl: f30e96e9fbb519146576a91746bfaa46639132f4617f847da6b0bc43f9b209cd
+  val.jsonl: d0121a03171fa558c238de5c0259f209e24788cba63f2f12dc23786c86d8aec6
+  test_seen.jsonl: 89b9c25713bb7d47fe1b3025eaecbeb69594303bd8cb9f36d972b97da9eb02a5
+  test_unseen.jsonl: ebeb555b9572b0c0d376b3ea9504eb1ecbd1e892133bd4512567fc4c441f448e
+  vocab.json: 3aaccdb83c5283eddb3f22f42907ba72acc913c849a548bb3643dd581e500e08
+counts:
+  train: 1685
+  val: 210
+  test_seen: 210
+  test_unseen: 238
+config:
+  seed: 42
+  paths:
+    raw: data/raw/teacher_requests.jsonl
+    interim: data/interim
+    processed: data/processed
+    results: results
+    checkpoints: checkpoints
+    model: models/baseline.pt
+  clean:
+    max_words: 30
+    min_chars: 8
+    min_ascii_share: 0.98
+    near_duplicate_jaccard: 0.8
+  split:
+    unseen_combo_share: 0.1
+    val_share: 0.1
+    test_share: 0.1
+  audit:
+    sample_size: 100
+  model:
+    n_layer: 4
+    n_head: 4
+    d_model: 192
+    dropout: 0.2
+    block_size: 192
+  train:
+    batch_size: 64
+    lr: 0.001
+    min_lr: 0.0001
+    warmup_steps: 100
+    max_steps: 3000
+    weight_decay: 0.1
+    grad_clip: 1.0
+    eval_every: 100
+    patience_evals: 6
+  eval:
+    samples_per_combo: 5
+    temperature: 0.8
+    max_new_chars: 200
+    latency_tokens: 200

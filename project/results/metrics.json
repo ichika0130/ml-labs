@@ -1,0 +1,92 @@
+{
+  "model": {
+    "type": "character-level GPT, 3 label tokens + <sep> prefix",
+    "parameters": 1832832,
+    "config": {
+      "n_layer": 4,
+      "n_head": 4,
+      "d_model": 192,
+      "dropout": 0.2,
+      "block_size": 192
+    },
+    "best_step": 1300,
+    "best_val_loss": 1.4497,
+    "size_bytes_state_dict_fp32": 7348090,
+    "size_bytes_file": 7350130
+  },
+  "data": {
+    "train": 1685,
+    "val": 210,
+    "test_seen": 210,
+    "test_unseen": 238,
+    "unseen_combinations": 24
+  },
+  "perplexity_per_char": {
+    "val": 4.2618,
+    "test_seen": 4.4263,
+    "test_unseen": 4.3384
+  },
+  "perplexity_per_char_with_wrong_labels": {
+    "test_seen": 4.7149,
+    "test_unseen": 4.6136
+  },
+  "condition_classifier": {
+    "chance": {
+      "personality": 0.125,
+      "action": 0.1,
+      "relationship": 0.3333
+    },
+    "on_teacher_lines (upper bound)": {
+      "test_seen": {
+        "personality": 0.4667,
+        "action": 0.4524,
+        "relationship": 0.4714,
+        "all_three": 0.0667,
+        "n_lines": 210
+      },
+      "test_unseen": {
+        "personality": 0.3193,
+        "action": 0.3824,
+        "relationship": 0.479,
+        "all_three": 0.0294,
+        "n_lines": 238
+      }
+    }
+  },
+  "generated": {
+    "n_lines": 1200,
+    "samples_per_combo": 5,
+    "temperature": 0.8,
+    "condition_accuracy_seen_combos": {
+      "personality": 0.3824,
+      "action": 0.1519,
+      "relationship": 0.4009,
+      "all_three": 0.0259,
+      "n_lines": 1080
+    },
+    "condition_accuracy_unseen_combos": {
+      "personality": 0.2583,
+      "action": 0.1417,
+      "relationship": 0.4333,
+      "all_three": 0.0083,
+      "n_lines": 120
+    },
+    "distinct_2": 0.6104,
+    "distinct_2_teacher_same_size": 0.6702,
+    "repetition_rate": 0.0,
+    "copy_rate": 0.0,
+    "unfinished_rate": 0.0,
+    "mean_chars": 51.4
+  },
+  "latency_ms_per_token_batch1_kvcache": {
+    "1_threads": 1.2966,
+    "4_threads": 0.9095
+  },
+  "constraints_from_proposal": {
+    "latency_ms_per_token_max": 50,
+    "size_MB_max": 5
+  },
+  "meets_size_limit": false,
+  "meets_latency_limit": true,
+  "environment_note": "Measured in the Linux ARM VM on the MacBook (4 vCPUs), PyTorch CPU."
+}

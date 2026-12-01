@@ -1,0 +1,79 @@
+{
+  "raw_sha256": "11b04e6df8f03eef4a584c3cbf85452466e7316edf61231a177764859e56ac94",
+  "validation": {
+    "requests": 240,
+    "requests_unparseable": 0,
+    "requests_wrong_line_count": 5,
+    "models": [
+      "qwen2.5:7b"
+    ],
+    "raw_lines": 2360,
+    "combinations_present": 240,
+    "combinations_missing": 0,
+    "label_problems": [],
+    "n_label_problems": 0
+  },
+  "cleaning": {
+    "raw_lines": 2360,
+    "kept": 2343,
+    "removed_by_reason": {
+      "names_the_personality": 11,
+      "near_duplicate": 2,
+      "exact_duplicate": 2,
+      "too_long": 1,
+      "stage_direction_or_speaker_name": 1
+    }
+  },
+  "split": {
+    "train": 1685,
+    "val": 210,
+    "test_seen": 210,
+    "test_unseen": 238
+  },
+  "unseen_combinations": [
+    "arrogant-helped_in_fight-hostile",
+    "cowardly-attacked-friendly",
+    "cowardly-bought_item-neutral",
+    "cowardly-ignored-friendly",
+    "cowardly-ignored-hostile",
+    "fanatical-bought_item-friendly",
+    "fanatical-ignored-hostile",
+    "greedy-bought_item-friendly",
+    "greedy-ignored-neutral",
+    "greedy-lied-friendly",
+    "greedy-lied-neutral",
+    "greedy-stole-friendly",
+    "greedy-stole-hostile",
+    "greedy-stole-neutral",
+    "grumpy-attacked-neutral",
+    "grumpy-failed_quest-neutral",
+    "grumpy-gave_gift-neutral",
+    "grumpy-lied-friendly",
+    "kind-completed_quest-hostile",
+    "kind-helped_in_fight-neutral",
+    "loyal-completed_quest-neutral",
+    "loyal-gave_gift-friendly",
+    "sarcastic-completed_quest-hostile",
+    "sarcastic-stole-friendly"
+  ],
+  "lines_per_combination": {
+    "min": 1,
+    "max": 10,
+    "mean": 9.8
+  },
+  "words_per_line": {
+    "min": 2,
+    "max": 24,
+    "mean": 9.96
+  },
+  "vocab_size": 84,
+  "characters_in_train": 59,
+  "unknown_chars_outside_train": 0,
+  "hashes": {
+    "train.jsonl": "f30e96e9fbb519146576a91746bfaa46639132f4617f847da6b0bc43f9b209cd",
+    "val.jsonl": "d0121a03171fa558c238de5c0259f209e24788cba63f2f12dc23786c86d8aec6",
+    "test_seen.jsonl": "89b9c25713bb7d47fe1b3025eaecbeb69594303bd8cb9f36d972b97da9eb02a5",
+    "test_unseen.jsonl": "ebeb555b9572b0c0d376b3ea9504eb1ecbd1e892133bd4512567fc4c441f448e",
+    "vocab.json": "3aaccdb83c5283eddb3f22f42907ba72acc913c849a548bb3643dd581e500e08"
+  }
+}

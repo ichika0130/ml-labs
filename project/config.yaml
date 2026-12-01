@@ -1,0 +1,48 @@
+# NPC dialogue project: all settings of the data pipeline, the baseline model and its evaluation.
+seed: 42
+
+paths:                        # relative to project/
+  raw: data/raw/teacher_requests.jsonl      # written by src/generate.py (teacher model via Ollama)
+  interim: data/interim
+  processed: data/processed
+  results: results
+  checkpoints: checkpoints                  # resumable training state (git-ignored)
+  model: models/baseline.pt                 # final baseline weights (committed)
+
+clean:
+  max_words: 30               # the teacher was asked for at most 30 words
+  min_chars: 8
+  min_ascii_share: 0.98       # share of ASCII characters; below this the line is treated as not English
+  near_duplicate_jaccard: 0.8 # character 3-gram Jaccard similarity above which a line is a near-duplicate
+
+split:
+  unseen_combo_share: 0.10    # share of the 240 label combinations held out completely (unseen-combination test)
+  val_share: 0.10             # of the lines of the remaining combinations
+  test_share: 0.10
+
+audit:
+  sample_size: 100            # random cleaned lines written to results/audit_sample.csv for checking by hand
+
+model:                        # character-level GPT, conditioned on 3 label tokens
+  n_layer: 4
+  n_head: 4
+  d_model: 192
+  dropout: 0.2                # small dataset, so fairly strong dropout
+  block_size: 192             # 3 label tokens + separator + characters + end token
+
+train:
+  batch_size: 64
+  lr: 1.0e-3
+  min_lr: 1.0e-4
+  warmup_steps: 100
+  max_steps: 3000
+  weight_decay: 0.1
+  grad_clip: 1.0
+  eval_every: 100
+  patience_evals: 6           # stop when validation loss has not improved for this many evaluations
+
+eval:
+  samples_per_combo: 5        # generated lines per test combination
+  temperature: 0.8
+  max_new_chars: 200
+  latency_tokens: 200

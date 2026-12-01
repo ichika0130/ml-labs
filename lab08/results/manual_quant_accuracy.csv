@@ -1,0 +1,14 @@
+weights_quantized,bits,granularity,test_acc
+none (FP32),32,-,0.9231
+conv2 only,8,per-tensor,0.9231
+conv2 only,8,per-channel,0.9231
+conv2 only,4,per-tensor,0.921
+conv2 only,4,per-channel,0.9229
+conv2 only,2,per-tensor,0.2031
+conv2 only,2,per-channel,0.7906
+all layers,8,per-tensor,0.9232
+all layers,8,per-channel,0.9232
+all layers,4,per-tensor,0.9159
+all layers,4,per-channel,0.9193
+all layers,2,per-tensor,0.1
+all layers,2,per-channel,0.1964

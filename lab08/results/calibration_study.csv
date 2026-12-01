@@ -1,0 +1,18 @@
+calibration_set,n_images,observer,input_scale,input_zero_point,input_range_covered,test_acc
+none (FP32 model),0,-,,,"test inputs: [-0.81, 2.02]",0.9231
+"real, 500 random train images (seed 0)",500,histogram,0.0111,73,"[-0.81, 2.02]",0.9252
+"real, 500 random train images (seed 0)",500,minmax,0.01111,73,"[-0.81, 2.02]",0.9249
+"real, 500 random train images (seed 1)",500,histogram,0.0111,73,"[-0.81, 2.02]",0.925
+"real, 500 random train images (seed 1)",500,minmax,0.01111,73,"[-0.81, 2.02]",0.9253
+"real, 500 random train images (seed 2)",500,histogram,0.0111,73,"[-0.81, 2.02]",0.9244
+"real, 500 random train images (seed 2)",500,minmax,0.01111,73,"[-0.81, 2.02]",0.9247
+"real, only 10 random train images",10,histogram,0.0111,73,"[-0.81, 2.02]",0.9254
+"real, only 10 random train images",10,minmax,0.01111,73,"[-0.81, 2.02]",0.9251
+one class only: 500 sandals,500,histogram,0.0111,73,"[-0.81, 2.02]",0.9249
+one class only: 500 sandals,500,minmax,0.01111,73,"[-0.81, 2.02]",0.9252
+"Gaussian noise N(0,1), 500",500,histogram,0.0322,128,"[-4.12, 4.09]",0.925
+"Gaussian noise N(0,1), 500",500,minmax,0.03624,126,"[-4.57, 4.68]",0.9239
+"real 500, one image corrupted (x20)",500,histogram,0.20819,78,"[-16.24, 36.85]",0.9215
+"real 500, one image corrupted (x20)",500,minmax,0.22219,73,"[-16.22, 40.44]",0.92
+"real images, not normalised (pipeline mismatch)",500,histogram,0.00392,0,"[0.00, 1.00]",0.7524
+"real images, not normalised (pipeline mismatch)",500,minmax,0.00392,0,"[0.00, 1.00]",0.7533
