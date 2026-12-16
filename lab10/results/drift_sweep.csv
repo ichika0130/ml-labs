@@ -1,0 +1,10 @@
+shift,accuracy,mean_intensity,ks_stat,ks_p,psi,alert
+none,0.926,0.2958,0.0656,3.65e-01,0.0742,False
+brightness +0.02,0.926,0.3156,0.1214,6.34e-03,0.1272,True
+brightness +0.05,0.929,0.3451,0.21,6.54e-08,0.3195,True
+brightness +0.10,0.917,0.3933,0.3552,3.51e-22,1.2752,True
+brightness +0.20,0.864,0.4827,0.5696,2.78e-59,3.8037,True
+contrast x0.8,0.918,0.2367,0.1724,1.84e-05,0.3013,True
+contrast x0.6,0.879,0.1775,0.3664,1.29e-23,1.6621,True
+rotated 90 degrees,0.065,0.2958,0.0656,3.65e-01,0.0742,False
+upside down,0.249,0.2958,0.0656,3.65e-01,0.0742,False

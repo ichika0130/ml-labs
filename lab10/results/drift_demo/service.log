@@ -1,0 +1,8 @@
+2026-12-16 16:10:58,401 INFO lab10.service: model lab7-baseline-e12438e89ef9 loaded in 11.4 ms (1 threads)
+2026-12-16 16:10:59,648 INFO lab10.monitoring: drift check ok (auto, 200 requests): KS p=0.384, PSI=0.029
+2026-12-16 16:11:00,046 INFO lab10.monitoring: drift check ok (auto, 300 requests): KS p=0.94, PSI=0.061
+2026-12-16 16:11:00,049 INFO lab10.monitoring: drift check ok (endpoint, 300 requests): KS p=0.94, PSI=0.061
+2026-12-16 16:11:00,475 WARNING lab10.monitoring: DRIFT ALERT: KS p=4.51e-05, PSI=0.279 (mean intensity 0.336 vs 0.284 in training)
+2026-12-16 16:11:00,891 WARNING lab10.monitoring: DRIFT ALERT: KS p=4.64e-18, PSI=1.175 (mean intensity 0.387 vs 0.284 in training)
+2026-12-16 16:11:01,305 WARNING lab10.monitoring: DRIFT ALERT: KS p=2.77e-21, PSI=1.257 (mean intensity 0.394 vs 0.284 in training)
+2026-12-16 16:11:01,311 WARNING lab10.monitoring: DRIFT ALERT: KS p=2.77e-21, PSI=1.257 (mean intensity 0.394 vs 0.284 in training)

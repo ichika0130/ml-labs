@@ -1,0 +1,60 @@
+{
+  "health": {
+    "status": "ok",
+    "model_step": 1300,
+    "requests_served": 0
+  },
+  "examples": [
+    {
+      "personality": "greedy",
+      "action": "gave_gift",
+      "relationship": "neutral",
+      "lines": [
+        "Ah, a most is must hard those still fercy the worth.",
+        "Oh, this is shall clever the stormble to reasure?"
+      ]
+    },
+    {
+      "personality": "cowardly",
+      "action": "attacked",
+      "relationship": "hostile",
+      "lines": [
+        "Be back the shadows, you have still fer the place.",
+        "Fear not, but me the of church of breed a days."
+      ]
+    },
+    {
+      "personality": "kind",
+      "action": "completed_quest",
+      "relationship": "friendly",
+      "lines": [
+        "Blessings bith talk, your proven we servalor.",
+        "Fear not, but me the of still of the Lord of be weath."
+      ]
+    },
+    {
+      "personality": "sarcastic",
+      "action": "failed_quest",
+      "relationship": "neutral",
+      "lines": [
+        "Ah, so you is myser, you'd no still feed the day, that eve you not agains.",
+        "Oh, a lift? I might it is the road worthat, I'd well you care."
+      ]
+    },
+    {
+      "personality": "fanatical",
+      "action": "stole",
+      "relationship": "hostile",
+      "lines": [
+        "Blessings bith talk, your pity!",
+        "Falsehoods heart the of strength!"
+      ]
+    }
+  ],
+  "timing": {
+    "requests": 30,
+    "client_latency_ms_p50": 104.9,
+    "client_latency_ms_max": 200.2,
+    "server_ms_per_token_p50": 2.112
+  }
+}

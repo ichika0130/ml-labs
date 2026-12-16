@@ -1,0 +1,2 @@
+after phase 'normal': {"time": "2026-12-16T16:11:00", "source": "endpoint", "requests_seen": 300, "n": 200, "ks_stat": 0.0376, "ks_p": 0.9398217071877767, "psi": 0.0612, "alert": false, "current_mean": 0.2846, "reference_mean": 0.2842}
+after phase 'brightness +0.10': {"time": "2026-12-16T16:11:01", "source": "endpoint", "requests_seen": 600, "n": 200, "ks_stat": 0.348, "ks_p": 2.7651183198847548e-21, "psi": 1.2569, "alert": true, "current_mean": 0.3935, "reference_mean": 0.2842}

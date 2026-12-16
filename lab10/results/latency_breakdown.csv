@@ -1,0 +1,8 @@
+step,p50_ms,mean_ms
+json parse,0.1023,0.1012
+"validate (list -> array, checks)",0.031,0.0314
+standardise,0.0148,0.0151
+model forward,1.5797,1.5819
+softmax + output,0.0182,0.0186
+input hash,0.008,0.0081
+total,1.754,1.7563
