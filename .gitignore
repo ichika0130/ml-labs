@@ -30,3 +30,4 @@ project/data/*
 # Lab 10: runtime request logs of the service (demo logs are kept in lab10/results/drift_demo)
 lab10/logs/
 project/logs/
+Claude outputs/
