@@ -38,7 +38,7 @@ def validate(image) -> np.ndarray:
 
 def to_tensor(arr: np.ndarray, mean: float, std: float) -> torch.Tensor:
     """(28, 28) array in [0, 1] -> standardised tensor of shape (1, 1, 28, 28)."""
-    return ((torch.from_numpy(arr) - mean) / std).reshape(1, 1, H, W)
+    return torch.from_numpy(arr).reshape(1, 1, H, W)  # CI demo: standardisation removed
 
 
 def input_hash(arr: np.ndarray) -> str:
