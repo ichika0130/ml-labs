@@ -54,8 +54,8 @@ All **28 tests pass** locally (4.3 s). The regression accuracy on the 1,000 fixe
 **Deliberately failing run.** In a copy of the folder, the standardisation in `preprocess.py` was removed. This is a realistic deployment bug: the service then feeds the model unstandardised images, a training–serving skew. Two tests fail: the preprocessing unit test and the regression test, whose accuracy drops to **0.7310**. The other 26 still pass, so a service with this bug would look healthy from `/health` and from the API tests alone.
 
 CI runs (GitHub Actions, `lab10-ci`):
-- Passing run: *link to be added after push*
-- Failing run (branch `ci-fail-demo`, standardisation removed): *link to be added after push*
+- **Passing:** [run #1](https://github.com/ichika0130/ml-labs/actions/runs/49843746466) (commit `9e476d4`, Lab 10) and [run #2](https://github.com/ichika0130/ml-labs/actions/runs/49847667249) (commit `2845ee4`) on `main`.
+- **Deliberately failing:** [run #3](https://github.com/ichika0130/ml-labs/actions/runs/49850211211) on branch `ci-fail-demo` (commit `4708d29`, standardisation removed), status *Failure*: pytest exits with code 1. `main` is unaffected.
 
 ### 3.2 Load test (`results/loadtest.csv`)
 
