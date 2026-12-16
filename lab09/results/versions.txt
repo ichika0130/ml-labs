@@ -1,0 +1,27 @@
+Python 3.10.12 (Linux-6.8.0-149-generic-aarch64-with-glibc2.35)
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.5.0
+scipy==1.15.3
+matplotlib==3.9.0
+seaborn: NOT INSTALLED
+torch==2.3.1
+torchvision==0.18.1
+torchinfo: NOT INSTALLED
+thop: NOT INSTALLED
+onnx==1.16.1
+onnxruntime==1.18.0
+mlflow==2.14.1
+memory-profiler: NOT INSTALLED
+psutil==7.2.2
+codecarbon==2.4.2
+fastapi: NOT INSTALLED
+uvicorn: NOT INSTALLED
+pytest: NOT INSTALLED
+httpx: NOT INSTALLED
+locust: NOT INSTALLED
+requests==2.34.2
+pyarrow==15.0.2
+joblib==1.6.0
+tqdm: NOT INSTALLED
+codecarbon 2.4.2

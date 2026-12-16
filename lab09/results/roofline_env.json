@@ -1,0 +1,26 @@
+{
+  "env": {
+    "python": "3.10.12",
+    "platform": "Linux-6.8.0-149-generic-aarch64-with-glibc2.35",
+    "torch": "2.3.1",
+    "cpu_count": 4,
+    "threads": 4,
+    "loadavg_1_5_15": [
+      0.96,
+      0.26,
+      0.09
+    ],
+    "time": "2026-12-09 16:13:23"
+  },
+  "peak": {
+    "chip": "Apple M5 (MacBook Air): 4 super cores up to 4.608 GHz + 6 efficiency cores up to 3.048 GHz",
+    "memory_bandwidth_GBps": 153.0,
+    "flop_per_cycle_per_core_fp32": 32,
+    "super_core_GHz": 4.608,
+    "vcpus": 4,
+    "compute_1core_GFLOPs": 147.456,
+    "compute_4core_GFLOPs": 589.824
+  },
+  "ridge_point_flop_per_byte_4core": 3.86,
+  "matmul_rel_error_vs_fp64": 6.062352795862746e-07
+}
